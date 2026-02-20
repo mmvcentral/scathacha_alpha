@@ -1,0 +1,60 @@
+;===============================================================================================
+;---| キャラクター定義 |------------------------------------------------------------------------
+;===============================================================================================
+;
+;===========================================================================
+;-| 基本情報 |--------------------------------------------------------------
+[Info]
+Name ="Scathacha"
+Displayname ="Scathacha"
+Author ="reddosukato+AnTor_M"
+Versiondate   =06,06,2017
+MugenVersion  =04,14,2002
+Pal.Defaults  =1
+
+;===========================================================================
+;-| 各種ファイル |----------------------------------------------------------
+[Files]
+Sprite   =Dat/Scathacha.sff
+Anim     =Dat/Scathacha.air
+Sound    =Dat/Scathacha.snd
+
+Cmd      =St/Scathacha.cmd
+Cns      =St/Scathacha.cns
+Stcommon =St/Scathacha_Common.st
+
+St  =St/Scathacha_-2.st
+pal1=Act/Scathacha_act01.act
+pal2=Act/Scathacha_act02.act
+pal3=Act/Scathacha_act03.act
+pal4=Act/Scathacha_act04.act
+pal5=Act/Scathacha_act05.act
+pal6=Act/Scathacha_act06.act
+pal7=Act/Scathacha_act07.act
+pal8=Act/Scathacha_act08.act
+pal9=Act/Scathacha_act09.act
+pal10=Act/Scathacha_act10.act
+pal11=Act/Scathacha_act11.act
+pal12=Act/Scathacha_act12.act
+st1=St/Scathacha_AI.st
+st2=St/Scathacha_IN.st
+st3=St/Scathacha_No.st
+st4=St/Scathacha_2.st
+st5=St/Scathacha_Enemy.st
+st6=St/Scathacha_UI.st
+st7=St/Scathacha_Nu.st
+
+;===========================================================================
+;-| カラーパレット |--------------------------------------------------------
+
+;===========================================================================
+;-| ストーリーボード設定 |--------------------------------------------------
+;[Arcade]
+;Intro.Storyboard  = intro.def
+;Ending.Storyboard = ending.def
+
+;===============================================================================================
+;===================================================================================================================================================================
+[Arcade]
+intro.storyboard=
+ending.storyboard=
